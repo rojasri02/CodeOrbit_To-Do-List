@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2E5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✨  🦋  ✨"
+            android:textSize="28sp"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <ImageView
+            android:id="@+id/imgWelcomePanda"
+            android:layout_width="280dp"
+            android:layout_height="260dp"
+            android:src="@drawable/panda_welcome"
+            android:scaleType="fitCenter"
+            android:contentDescription="Cute panda holding a star"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PandaTasks"
+            android:textSize="38sp"
+            android:textStyle="bold"
+            android:textColor="#29204B"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plan  •  Organize  •  Achieve"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#49376C"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your little helper\nfor a productive day ♡"
+            android:textSize="16sp"
+            android:textColor="#49376C"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐾       🐾       🐾"
+            android:textSize="28sp"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Let's Get Started ♡"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9875D5"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

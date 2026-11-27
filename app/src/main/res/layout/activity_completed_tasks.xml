@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5E9FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btnBackCompleted"
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="‹"
+                android:textSize="32sp"
+                android:textColor="#49376C"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Completed Tasks"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#30234E"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="✓"
+                android:textSize="25sp"
+                android:textColor="#6BBE75"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCompletedCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0 tasks completed"
+            android:textSize="14sp"
+            android:textColor="#8060C5"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+        <LinearLayout
+            android:id="@+id/completedTaskList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <ImageView
+            android:id="@+id/imgCompletedPanda"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/panda_celebration"
+            android:scaleType="fitCenter"
+            android:contentDescription="Sleeping panda"/>
+
+        <TextView
+            android:id="@+id/tvCompletedMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You're all caught up!"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#30234E"
+            android:gravity="center"
+            android:padding="8dp"/>
+
+        <TextView
+            android:id="@+id/tvCompletedSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No completed tasks yet."
+            android:textSize="15sp"
+            android:textColor="#49376C"
+            android:gravity="center"
+            android:padding="6dp"/>
+
+        <Button
+            android:id="@+id/btnAddMoreTasks"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="14dp"
+            android:text="Let's add some tasks ✨"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#9875D5"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌿  🌼  🌱  🌷  🌿"
+            android:textSize="27sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
