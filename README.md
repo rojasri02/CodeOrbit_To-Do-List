@@ -133,7 +133,7 @@ flowchart TD
 ### 🐼 Welcome Screen
 
 <p align="center">
-  <img src="Screenshots/welcome.png" width="250" alt="PandaTasks Welcome Screen"/>
+  <img src="Screenshots/Welcome.png" width="250" alt="PandaTasks Welcome Screen"/>
 </p>
 
 ### 🏠 Home Screen
