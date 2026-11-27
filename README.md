@@ -213,7 +213,7 @@ git clone https://github.com/rojasri02/PandaTasks.git
 ### 2. Navigate to the Project
 
 ```bash
-cd PandaTasks
+cd To Do List
 ```
 
 ### 3. Open in Android Studio
