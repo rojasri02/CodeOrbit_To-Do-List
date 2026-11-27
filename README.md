@@ -139,7 +139,7 @@ flowchart TD
 ### 🏠 Home Screen
 
 <p align="center">
-  <img src="Screenshots/home.png" width="250" alt="PandaTasks Home Screen"/>
+  <img src="Screenshots/home2.png" width="250" alt="PandaTasks Home Screen"/>
 </p>
 
 ### ➕ Add Task Screen
